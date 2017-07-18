@@ -17,8 +17,8 @@ line(x1, y1, x2, y2); //Crear una línea, donde el vértice de inicio se ubica e
 rect(x, y, ancho, alto); //Crear un rectángulo, donde su origen se ubicará en el vértice superior izquierdo, poniendo además su ancho y alto.   
 ellipse(x, y, ancho, alto); //Crear una esfera ubicada en las coordenadas x e y. Agregando además su respectivo ancho y alto.    
   
-## Cómo escribir un código, ejemplo:
 ***
+## Cómo escribir un código, ejemplo:
 
 ### Declarar una variable:  
   
@@ -42,6 +42,7 @@ line(x, y, x2, y2); // Se crea una línea, donde el vértice de inicio se ubica 
   
   
   
+***
 Una buena fuente de información para contestar dudas sobre Processing es en su página de Referencias:
 https://processing.org/reference/  
 
