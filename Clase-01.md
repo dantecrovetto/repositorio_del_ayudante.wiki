@@ -1,5 +1,5 @@
 # Material de apoyo clase 01
-***
+
 
 
 ## Varibales más usadas:
