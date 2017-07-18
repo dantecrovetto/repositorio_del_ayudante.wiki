@@ -2,7 +2,7 @@
 
 
 
-## Varibales más usadas:
+### ## Varibales más usadas:
 ***
 
 int: Variable tipo entera.  
