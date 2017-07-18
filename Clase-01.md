@@ -6,9 +6,9 @@
 
 ### Variables más usadas:
   
-int: // Variable tipo entera.  
-float: // Variable tipo decimal.  
-boolean: // Variable verdadera o negativa.  
+int: text;// Variable (text) de tipo entera.  
+float: text;// Variable (text) de tipo decimal.  
+boolean: text;// Variable (text) que puede ser verdadera o negativa.  
   
 ### Figuras básicas:  
   
